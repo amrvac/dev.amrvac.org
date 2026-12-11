@@ -104,24 +104,40 @@ Functions/Subroutines</h2></td></tr>
 <tr class="memdesc:af45f9ba91539e8a29b7ebfe257a97f7c"><td class="mdescLeft">&#160;</td><td class="mdescRight">The non-conservative Hancock predictor for TVDLF.  <br /></td></tr>
 <tr class="memitem:a73a62c8f8dfc64efbc07af1c2085a9b5" id="r_a73a62c8f8dfc64efbc07af1c2085a9b5"><td class="memItemLeft" align="right" valign="top">subroutine, public&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacemod__finite__volume.html#a73a62c8f8dfc64efbc07af1c2085a9b5">mod_finite_volume::finite_volume</a> (method, qdt, dtfactor, ixil, ixol, idimslim, qtc, sct, qt, snew, fc, fe, dxs, x)</td></tr>
 <tr class="memdesc:a73a62c8f8dfc64efbc07af1c2085a9b5"><td class="mdescLeft">&#160;</td><td class="mdescRight">finite volume method  <br /></td></tr>
-<tr class="memitem:a9e2798344330527451517501c987da7b" id="r_a9e2798344330527451517501c987da7b"><td class="memItemLeft" align="right" valign="top">subroutine&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9e2798344330527451517501c987da7b">get_riemann_flux_tvdmu</a> ()</td></tr>
+<tr class="memitem:a7fb386cf16cb4bea515bef2ca4886fcc" id="r_a7fb386cf16cb4bea515bef2ca4886fcc"><td class="memItemLeft" align="right" valign="top">subroutine&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7fb386cf16cb4bea515bef2ca4886fcc">tvdmu_reconstruct</a> (idims)</td></tr>
+<tr class="memdesc:a7fb386cf16cb4bea515bef2ca4886fcc"><td class="mdescLeft">&#160;</td><td class="mdescRight">TVDMU: the characteristic limiter (tvdlimit2) needs the reconstructed states of direction idims. Since the flux updates were moved out of the reconstruction loop (commit 75fe45711), wLC, wRC and ixC there belong to the last direction. Rebuild them for idims, exactly as in that loop.  <br /></td></tr>
 <tr class="memitem:ad2db0b98318dfd688534a66f8abf9733" id="r_ad2db0b98318dfd688534a66f8abf9733"><td class="memItemLeft" align="right" valign="top">subroutine, public&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacemod__finite__volume.html#ad2db0b98318dfd688534a66f8abf9733">mod_finite_volume::reconstruct_lr</a> (ixil, ixll, ixrl, idims, w, wlc, wrc, wlp, wrp, x, dxdim)</td></tr>
 <tr class="memdesc:ad2db0b98318dfd688534a66f8abf9733"><td class="mdescLeft">&#160;</td><td class="mdescRight">Determine the upwinded wLC(ixL) and wRC(ixR) from w. the wCT is only used when PPM is exploited.  <br /></td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function/Subroutine Documentation</h2>
-<a id="a9e2798344330527451517501c987da7b" name="a9e2798344330527451517501c987da7b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9e2798344330527451517501c987da7b">&#9670;&#160;</a></span>get_riemann_flux_tvdmu()</h2>
+<a id="a7fb386cf16cb4bea515bef2ca4886fcc" name="a7fb386cf16cb4bea515bef2ca4886fcc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7fb386cf16cb4bea515bef2ca4886fcc">&#9670;&#160;</a></span>tvdmu_reconstruct()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">subroutine finite_volume::get_riemann_flux_tvdmu</td>
+          <td class="memname">subroutine finite_volume::tvdmu_reconstruct </td>
+          <td>(</td>
+          <td class="paramtype">integer, intent(in)</td>          <td class="paramname"><span class="paramname"><em>idims</em></span></td><td>)</td>
+          <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="mod__finite__volume_8t_source.html#l00432">432</a> of file <a class="el" href="mod__finite__volume_8t_source.html">mod_finite_volume.t</a>.</p>
+<p>TVDMU: the characteristic limiter (tvdlimit2) needs the reconstructed states of direction idims. Since the flux updates were moved out of the reconstruction loop (commit 75fe45711), wLC, wRC and ixC there belong to the last direction. Rebuild them for idims, exactly as in that loop. </p>
+
+<p class="definition">Definition at line <a class="el" href="mod__finite__volume_8t_source.html#l00446">446</a> of file <a class="el" href="mod__finite__volume_8t_source.html">mod_finite_volume.t</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="mod__finite__volume_8t_a7fb386cf16cb4bea515bef2ca4886fcc_cgraph.png" border="0" usemap="#amod__finite__volume_8t_a7fb386cf16cb4bea515bef2ca4886fcc_cgraph" loading="lazy" alt=""/></div>
+<map name="amod__finite__volume_8t_a7fb386cf16cb4bea515bef2ca4886fcc_cgraph" id="amod__finite__volume_8t_a7fb386cf16cb4bea515bef2ca4886fcc_cgraph">
+<area shape="rect" title="TVDMU: the characteristic limiter (tvdlimit2) needs the reconstructed states of direction idims...." alt="" coords="5,14,149,42"/>
+<area shape="rect" href="namespacemod__finite__volume.html#ad2db0b98318dfd688534a66f8abf9733" title="Determine the upwinded wLC(ixL) and wRC(ixR) from w. the wCT is only used when PPM is exploited." alt="" coords="197,5,351,50"/>
+<area shape="poly" title=" " alt="" coords="149,25,184,27,179,28,149,30"/>
+</map>
+</div>
 
 </div>
 </div>
