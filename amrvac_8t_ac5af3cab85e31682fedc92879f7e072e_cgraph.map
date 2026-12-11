@@ -16,16 +16,16 @@
 <area shape="poly" id="edge10_Node000001_Node000070" title=" " alt="" coords="127,418,183,419,179,422,129,423"/>
 <area shape="rect" id="Node000085" href="$namespacemod__input__output.html#a061b50e8aaaaf828c94809adf831ccbe" title=" " alt="" coords="176,459,400,486"/>
 <area shape="poly" id="edge12_Node000001_Node000085" title=" " alt="" coords="127,432,213,453,209,456,129,437"/>
-<area shape="rect" id="Node000163" href="$namespacemod__dt.html#aea859f9346411815a5d7a157dd8afab0" title="setdt &#45; set dt for all levels between levmin and levmax. dtpar&gt;0 &#45;&#45;&gt; use fixed dtpar for all level dt..." alt="" coords="232,511,344,538"/>
-<area shape="poly" id="edge13_Node000001_Node000163" title=" " alt="" coords="83,432,125,465,177,495,219,511,214,513,175,500,122,469,84,438"/>
+<area shape="rect" id="Node000164" href="$namespacemod__dt.html#aea859f9346411815a5d7a157dd8afab0" title="setdt &#45; set dt for all levels between levmin and levmax. dtpar&gt;0 &#45;&#45;&gt; use fixed dtpar for all level dt..." alt="" coords="232,511,344,538"/>
+<area shape="poly" id="edge13_Node000001_Node000164" title=" " alt="" coords="83,432,125,465,177,495,219,511,214,513,175,500,122,469,84,438"/>
 <area shape="rect" id="Node000019" href="$namespacemod__timing.html#ac755f1bde7c24bcb7a14b8b8974ed085" title="All EoS time so far; windows that enclose EoS calls subtract its change." alt="" coords="448,636,616,664"/>
 <area shape="poly" id="edge14_Node000001_Node000019" title=" " alt="" coords="75,432,115,490,144,521,177,548,207,564,234,574,284,582,336,585,401,598,485,630,480,630,399,603,336,590,284,587,233,579,205,569,174,552,140,525,111,493,76,437"/>
 <area shape="rect" id="Node000018" href="$namespacemod__timing.html#aeb77f6de080f9195bfeb44302d18a6c9" title="Wall time since timer_open, less the EoS and ghost&#45;cell time spent in between." alt="" coords="196,636,380,664"/>
 <area shape="poly" id="edge16_Node000001_Node000018" title=" " alt="" coords="74,432,112,507,142,552,177,592,204,612,234,629,229,630,201,616,174,596,137,555,108,510,73,438"/>
 <area shape="rect" id="Node000020" href="$namespacemod__timing.html#aafe162e97fd62938133a9f8c12e5f04d" title="Open a timing window, whose length leaves out the EoS and ghost&#45;cell time spent inside it,..." alt="" coords="197,688,378,716"/>
 <area shape="poly" id="edge19_Node000001_Node000020" title=" " alt="" coords="70,432,80,481,98,546,112,580,129,615,151,646,177,673,186,681,181,681,174,677,147,649,125,617,107,583,93,547,75,482,69,437"/>
-<area shape="rect" id="Node000168" href="$namespacemod__timing.html#aaa6068354f752a35602a5a93fc89e694" title="Zero the category timers of the time loop, so that the summary covers the loop only." alt="" coords="213,740,362,784"/>
-<area shape="poly" id="edge21_Node000001_Node000168" title=" " alt="" coords="69,432,77,489,93,567,107,609,125,651,148,691,177,725,202,743,196,743,174,729,144,694,120,654,102,611,88,568,72,489,68,437"/>
+<area shape="rect" id="Node000169" href="$namespacemod__timing.html#aaa6068354f752a35602a5a93fc89e694" title="Zero the category timers of the time loop, so that the summary covers the loop only." alt="" coords="213,740,362,784"/>
+<area shape="poly" id="edge21_Node000001_Node000169" title=" " alt="" coords="69,432,77,489,93,567,107,609,125,651,148,691,177,725,202,743,196,743,174,729,144,694,120,654,102,611,88,568,72,489,68,437"/>
 <area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="250,29,244,20,249,11,264,5,288,3,314,5,329,13,324,15,312,10,288,8,265,10,252,15,249,20,255,28"/>
 <area shape="poly" id="edge3_Node000002_Node000024" title=" " alt="" coords="342,55,401,73,461,95,457,97,399,78,343,60"/>
 <area shape="poly" id="edge5_Node000043_Node000024" title=" " alt="" coords="363,142,435,135,431,138,366,147"/>

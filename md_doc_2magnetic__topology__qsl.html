@@ -148,14 +148,10 @@ $(function() {
 </div><!-- fragment --><p>The Cartesian and spherical TDm/RBSL examples are in <span class="tt">tests/demo4/MagneticTopologyQSL_Cart/</span> and <span class="tt">tests/demo4/MagneticTopologyQSL_Sph/</span>. Each has <span class="tt">par_init/</span>, <span class="tt">par_showcase/</span>, and <span class="tt">par_benchmark/</span> inputs.</p>
 <p>OpenMP currently accelerates seed-level tracing for <span class="tt">axis_plane_full_vtu</span> with both <span class="tt">mt_vtk_detail = 'minimal'</span> and <span class="tt">mt_vtk_detail = 'full'</span>. It also covers the seed-level product loops for <span class="tt">arbitrary_plane_products</span>, <span class="tt">seed_products</span>, and <span class="tt">volume_vti</span>. VTU/VTI/CSV writing remains serial. Start with <span class="tt">OMP_NUM_THREADS=4</span> or <span class="tt">8</span> and benchmark locally; avoid oversubscription such as running many MPI ranks while each rank also uses many OpenMP threads. Very large volume products can still be expensive because snapshot loading, final product arrays, and VTI writing are not distributed.</p>
 <h1>Namelist Runner</h1>
-<p>Recommended Cartesian showcase settings use RK45 with local cell-fraction step control:</p>
-<div class="fragment"><div class="line">mt_trace_integrator   = <span class="stringliteral">&#39;rk45_cartesian&#39;</span></div>
-<div class="line">mt_step_control       = <span class="stringliteral">&#39;cell_fraction&#39;</span></div>
-<div class="line">mt_step_fraction      = 4.0d0</div>
-<div class="line">mt_max_steps          = -1</div>
-<div class="line">mt_rk45_rtol          = 1.d-4</div>
-<div class="line">mt_rk45_tangent_rtol  = 1.d-3</div>
-</div><!-- fragment --><p>The practical RK2 alternative is:</p>
+<p>Selecting <span class="tt">rk45_cartesian</span> or <span class="tt">rk45_spherical</span> enables adaptive tracing with <span class="tt">domain_fraction</span> step control by default. The domain fraction is 1/16 in Cartesian geometry (including stretched grids) and 1/4 in spherical geometry. Both use <span class="tt">mt_rk45_atol = 1.d-8</span>, <span class="tt">mt_rk45_rtol = 3.d-5</span>, and <span class="tt">mt_rk45_tangent_rtol = 3.d-4</span>. The benchmark namelists use these defaults. To override the maximum step, set <span class="tt">mt_domain_fraction</span>; to limit steps in units of the local cell size, set <span class="tt">mt_step_control = 'cell_fraction'</span> and <span class="tt">mt_step_fraction</span> (for example, 4 for a four-cell cap). RK2 remains the default integrator and uses <span class="tt">global_cell_fraction</span> unless a step-control mode is specified.</p>
+<p>At the current leaf level let $N_{\min}$ be the smallest of the three whole-domain cell counts. The arc-length cap is $h_{\max}=f N_{\min}/\sqrt{\sum_i [(dx^i/ds)/\Delta x^i]^2}$, where $f$ is <span class="tt">mt_domain_fraction</span> and the spacings are between adjacent cell centres at the tracing point. The spherical coordinate derivatives include the radius and latitude metric factors. On an isotropic Cartesian grid the cap is a fraction of the shortest domain side. On an anisotropic or stretched grid it also depends on field direction and local spacing. Uniform refinement doubles the cell counts and halves the spacings.</p>
+<p>A positive <span class="tt">mt_dL</span> further caps the physical step. RK45 starts within one local cell scale and adapts below the cap using its error estimates. RK2 uses the capped step directly. The <span class="tt">cell_fraction</span> and <span class="tt">global_cell_fraction</span> modes continue to use <span class="tt">mt_step_fraction</span>.</p>
+<p>The practical RK2 alternative is:</p>
 <div class="fragment"><div class="line">mt_trace_integrator   = <span class="stringliteral">&#39;rk2&#39;</span></div>
 <div class="line">mt_step_control       = <span class="stringliteral">&#39;cell_fraction&#39;</span></div>
 <div class="line">mt_step_fraction      = 2.0d0</div>
@@ -175,10 +171,6 @@ $(function() {
 <div class="line">  mt_ny = 128</div>
 <div class="line">  mt_z0 = 0.d0</div>
 <div class="line">  mt_trace_integrator = <span class="stringliteral">&#39;rk45_cartesian&#39;</span></div>
-<div class="line">  mt_step_control = <span class="stringliteral">&#39;cell_fraction&#39;</span></div>
-<div class="line">  mt_step_fraction = 4.0d0</div>
-<div class="line">  mt_rk45_rtol = 1.d-4</div>
-<div class="line">  mt_rk45_tangent_rtol = 1.d-3</div>
 <div class="line">  mt_max_steps = -1</div>
 <div class="line">  mt_compute_twist = .true.</div>
 <div class="line">  mt_compute_q = .true.</div>

@@ -1,12 +1,10 @@
 <map id="mod_trace_field::trace_periodic_phi_supported" name="mod_trace_field::trace_periodic_phi_supported">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,92,185,136"/>
-<area shape="poly" id="edge5_Node000001_Node000001" title=" " alt="" coords="50,91,49,81,57,72,72,67,95,65,120,67,137,76,132,77,119,73,95,70,73,72,60,77,54,83,56,91"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,57,185,102"/>
+<area shape="poly" id="edge4_Node000001_Node000001" title=" " alt="" coords="50,56,49,47,57,38,72,32,95,30,120,33,137,41,132,42,119,38,95,35,73,37,60,42,54,48,56,57"/>
 <area shape="rect" id="Node000002" href="$namespacemod__geometry.html#a9af21193cc064e92debf8e7b96f86a60" title="Calculate curl of a vector qvec within ixL Options to employ standard second order CD evaluations use..." alt="" coords="233,5,425,33"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="134,89,180,65,232,42,254,37,250,39,234,47,183,69,137,93"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="183,54,260,36,255,39,185,59"/>
 <area shape="rect" id="Node000003" href="$namespacemod__trace__field.html#ad82d49ec2c6eb75a4c6b83ef4fd9d0e2" title=" " alt="" coords="250,57,408,102"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="184,98,237,92,232,94,186,103"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="185,77,237,78,232,80,185,82"/>
 <area shape="rect" id="Node000004" href="$namespacemod__particle__base.html#a557c63a62cb1491a66af98fb29258dd5" title=" " alt="" coords="253,126,405,171"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="185,124,240,134,235,136,185,130"/>
-<area shape="rect" id="Node000007" href="$namespacemod__trace__field.html#a7b90a9a3709ce188ac2e752038d1b65e" title=" " alt="" coords="244,195,414,222"/>
-<area shape="poly" id="edge4_Node000001_Node000007" title=" " alt="" coords="136,134,183,158,234,181,255,190,249,190,232,186,180,163,135,139"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="173,99,240,121,235,122,172,105"/>
 </map>

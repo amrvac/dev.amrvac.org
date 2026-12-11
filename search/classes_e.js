@@ -6,9 +6,10 @@ var searchData=
   ['trace_5flength_5fresult_3',['trace_length_result',['../structmod__trace__field_1_1trace__length__result.html',1,'mod_trace_field']]],
   ['trace_5fmapping_5fresult_4',['trace_mapping_result',['../structmod__trace__field_1_1trace__mapping__result.html',1,'mod_trace_field']]],
   ['trace_5fqperp_5fresult_5',['trace_qperp_result',['../structmod__trace__field_1_1trace__qperp__result.html',1,'mod_trace_field']]],
-  ['trace_5ftopology_5fresult_6',['trace_topology_result',['../structmod__trace__field_1_1trace__topology__result.html',1,'mod_trace_field']]],
-  ['trace_5ftwist_5fresult_7',['trace_twist_result',['../structmod__trace__field_1_1trace__twist__result.html',1,'mod_trace_field']]],
-  ['transform_5fw_8',['transform_w',['../interfacemod__usr__methods_1_1transform__w.html',1,'mod_usr_methods']]],
-  ['tree_5fnode_9',['tree_node',['../structmod__forest_1_1tree__node.html',1,'mod_forest']]],
-  ['tree_5fnode_5fptr_10',['tree_node_ptr',['../structmod__forest_1_1tree__node__ptr.html',1,'mod_forest']]]
+  ['trace_5fset_5fstep_5fcontrol_6',['trace_set_step_control',['../interfacemod__trace__field_1_1trace__set__step__control.html',1,'mod_trace_field']]],
+  ['trace_5ftopology_5fresult_7',['trace_topology_result',['../structmod__trace__field_1_1trace__topology__result.html',1,'mod_trace_field']]],
+  ['trace_5ftwist_5fresult_8',['trace_twist_result',['../structmod__trace__field_1_1trace__twist__result.html',1,'mod_trace_field']]],
+  ['transform_5fw_9',['transform_w',['../interfacemod__usr__methods_1_1transform__w.html',1,'mod_usr_methods']]],
+  ['tree_5fnode_10',['tree_node',['../structmod__forest_1_1tree__node.html',1,'mod_forest']]],
+  ['tree_5fnode_5fptr_11',['tree_node_ptr',['../structmod__forest_1_1tree__node__ptr.html',1,'mod_forest']]]
 ];
