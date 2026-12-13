@@ -100,7 +100,7 @@ Variables</h2></td></tr>
 <tr class="memitem:a74d2180b2c5ab8d1e4efc13c43b53c42" id="r_a74d2180b2c5ab8d1e4efc13c43b53c42"><td class="memItemLeft" align="right" valign="top">integer, public, protected&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a74d2180b2c5ab8d1e4efc13c43b53c42">rho_</a> = 1</td></tr>
 <tr class="memdesc:a74d2180b2c5ab8d1e4efc13c43b53c42"><td class="mdescLeft">&#160;</td><td class="mdescRight">index of the single scalar unknown  <br /></td></tr>
 <tr class="memitem:a5b37437985171bb23b83cfe208de062f" id="r_a5b37437985171bb23b83cfe208de062f"><td class="memItemLeft" align="right" valign="top">integer, public, protected&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5b37437985171bb23b83cfe208de062f">nonlinear_flux_type</a> = 1</td></tr>
-<tr class="memdesc:a5b37437985171bb23b83cfe208de062f"><td class="mdescLeft">&#160;</td><td class="mdescRight">switch between burgers (i.e. rho**2) or nonconvex flux (i.e. rho**3)  <br /></td></tr>
+<tr class="memdesc:a5b37437985171bb23b83cfe208de062f"><td class="mdescLeft">&#160;</td><td class="mdescRight">switch between burgers (i.e. rho**2) or nonconvex flux (i.e. rho**3) or (3) the KPP rotating-wave flux f = (sin rho, cos rho) in 2D (Kurganov, Petrova &amp; Popov 2007, SIAM J. Sci. Comput. 29, 2381)  <br /></td></tr>
 <tr class="memitem:a673d1030c11f7d04b8102184cde63dd6" id="r_a673d1030c11f7d04b8102184cde63dd6"><td class="memItemLeft" align="right" valign="top">logical, public, protected&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a673d1030c11f7d04b8102184cde63dd6">kdv_source_term</a> = .false.</td></tr>
 <tr class="memdesc:a673d1030c11f7d04b8102184cde63dd6"><td class="mdescLeft">&#160;</td><td class="mdescRight">whether the KdV source term is added  <br /></td></tr>
 <tr class="memitem:a403df902a5cef2ae5437beda91ec2a8e" id="r_a403df902a5cef2ae5437beda91ec2a8e"><td class="memItemLeft" align="right" valign="top">logical, public, protected&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a403df902a5cef2ae5437beda91ec2a8e">nonlinear_particles</a> = .false.</td></tr>
@@ -158,7 +158,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="mod__nonlinear__phys_8t_source.html#l00166">166</a> of file <a class="el" href="mod__nonlinear__phys_8t_source.html">mod_nonlinear_phys.t</a>.</p>
+<p class="definition">Definition at line <a class="el" href="mod__nonlinear__phys_8t_source.html#l00168">168</a> of file <a class="el" href="mod__nonlinear__phys_8t_source.html">mod_nonlinear_phys.t</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -187,7 +187,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="mod__nonlinear__phys_8t_source.html#l00061">61</a> of file <a class="el" href="mod__nonlinear__phys_8t_source.html">mod_nonlinear_phys.t</a>.</p>
+<p class="definition">Definition at line <a class="el" href="mod__nonlinear__phys_8t_source.html#l00063">63</a> of file <a class="el" href="mod__nonlinear__phys_8t_source.html">mod_nonlinear_phys.t</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -218,7 +218,7 @@ Here is the call graph for this function:</div>
 
 <p>whether the KdV source term is added </p>
 
-<p class="definition">Definition at line <a class="el" href="mod__nonlinear__phys_8t_source.html#l00016">16</a> of file <a class="el" href="mod__nonlinear__phys_8t_source.html">mod_nonlinear_phys.t</a>.</p>
+<p class="definition">Definition at line <a class="el" href="mod__nonlinear__phys_8t_source.html#l00018">18</a> of file <a class="el" href="mod__nonlinear__phys_8t_source.html">mod_nonlinear_phys.t</a>.</p>
 
 </div>
 </div>
@@ -234,9 +234,9 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p>switch between burgers (i.e. rho**2) or nonconvex flux (i.e. rho**3) </p>
+<p>switch between burgers (i.e. rho**2) or nonconvex flux (i.e. rho**3) or (3) the KPP rotating-wave flux f = (sin rho, cos rho) in 2D (Kurganov, Petrova &amp; Popov 2007, SIAM J. Sci. Comput. 29, 2381) </p>
 
-<p class="definition">Definition at line <a class="el" href="mod__nonlinear__phys_8t_source.html#l00013">13</a> of file <a class="el" href="mod__nonlinear__phys_8t_source.html">mod_nonlinear_phys.t</a>.</p>
+<p class="definition">Definition at line <a class="el" href="mod__nonlinear__phys_8t_source.html#l00015">15</a> of file <a class="el" href="mod__nonlinear__phys_8t_source.html">mod_nonlinear_phys.t</a>.</p>
 
 </div>
 </div>
@@ -254,7 +254,7 @@ Here is the call graph for this function:</div>
 
 <p>Whether particles module is added. </p>
 
-<p class="definition">Definition at line <a class="el" href="mod__nonlinear__phys_8t_source.html#l00019">19</a> of file <a class="el" href="mod__nonlinear__phys_8t_source.html">mod_nonlinear_phys.t</a>.</p>
+<p class="definition">Definition at line <a class="el" href="mod__nonlinear__phys_8t_source.html#l00021">21</a> of file <a class="el" href="mod__nonlinear__phys_8t_source.html">mod_nonlinear_phys.t</a>.</p>
 
 </div>
 </div>
