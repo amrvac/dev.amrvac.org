@@ -1008,7 +1008,7 @@ $(function() {
 <div class="line"><a id="l00924" name="l00924"></a><span class="lineno">  924</span> </div>
 <div class="line"><a id="l00925" name="l00925"></a><span class="lineno">  925</span>        <span class="keywordtype">double precision</span> :: inv_rho, eint_val, t_loc, y_loc</div>
 <div class="line"><a id="l00926" name="l00926"></a><span class="lineno">  926</span>        <span class="keywordtype">double precision</span> :: nh(ixi^s), log_nh(ixi^s)</div>
-<div class="line"><a id="l00927" name="l00927"></a><span class="lineno">  927</span>        <span class="keywordtype">double precision</span> :: vel(ixo^s,1:<a class="code hl_variable" href="namespacemod__global__parameters.html#a6d65136b05163940551f4704a2dc13b8">ndir</a>), emech(ixo^s)</div>
+<div class="line"><a id="l00927" name="l00927"></a><span class="lineno">  927</span>        <span class="keywordtype">double precision</span> :: vel(ixi^s,1:<a class="code hl_variable" href="namespacemod__global__parameters.html#a6d65136b05163940551f4704a2dc13b8">ndir</a>), emech(ixi^s)</div>
 <div class="line"><a id="l00928" name="l00928"></a><span class="lineno">  928</span>        <span class="keywordtype">integer</span> :: ix^<a class="code hl_variable" href="namespacemod__global__parameters.html#a71ee003132d53879487a9076243b2402">d</a></div>
 <div class="line"><a id="l00929" name="l00929"></a><span class="lineno">  929</span> </div>
 <div class="line"><a id="l00930" name="l00930"></a><span class="lineno">  930</span>        <span class="keyword">call </span>eos%get_nH(w, x, ixi^<a class="code hl_variable" href="namespacemod__global__parameters.html#a8242f42a9b14d7655e6eb74ee23e6195">l</a>, ixo^<a class="code hl_variable" href="namespacemod__global__parameters.html#a8242f42a9b14d7655e6eb74ee23e6195">l</a>, nh)</div>
@@ -1415,7 +1415,7 @@ $(function() {
 <div class="line"><a id="l01331" name="l01331"></a><span class="lineno"> 1331</span>        <span class="keywordtype">double precision</span>, <span class="keywordtype">intent(in)</span> :: x(ixi^s,1:<a class="code hl_variable" href="namespacemod__global__parameters.html#a44dda3cb334ff384ee40e1797717cc38">ndim</a>)</div>
 <div class="line"><a id="l01332" name="l01332"></a><span class="lineno"> 1332</span>        <span class="keywordtype">double precision</span>, <span class="keywordtype">intent(out)</span>:: pth(ixi^s)</div>
 <div class="line"><a id="l01333" name="l01333"></a><span class="lineno"> 1333</span> </div>
-<div class="line"><a id="l01334" name="l01334"></a><span class="lineno"> 1334</span>        <span class="keywordtype">double precision</span> :: vel(ixo^s,1:<a class="code hl_variable" href="namespacemod__global__parameters.html#a6d65136b05163940551f4704a2dc13b8">ndir</a>), emech(ixo^s)</div>
+<div class="line"><a id="l01334" name="l01334"></a><span class="lineno"> 1334</span>        <span class="keywordtype">double precision</span> :: vel(ixi^s,1:<a class="code hl_variable" href="namespacemod__global__parameters.html#a6d65136b05163940551f4704a2dc13b8">ndir</a>), emech(ixi^s)</div>
 <div class="line"><a id="l01335" name="l01335"></a><span class="lineno"> 1335</span>        <span class="keywordtype">integer</span> :: iw, ix^<a class="code hl_variable" href="namespacemod__global__parameters.html#a71ee003132d53879487a9076243b2402">d</a></div>
 <div class="line"><a id="l01336" name="l01336"></a><span class="lineno"> 1336</span> </div>
 <div class="line"><a id="l01337" name="l01337"></a><span class="lineno"> 1337</span>        <span class="keywordflow">if</span>(mhd_internal_e) <span class="keywordflow">then</span></div>
@@ -1648,7 +1648,7 @@ $(function() {
 <div class="line"><a id="l01564" name="l01564"></a><span class="lineno"> 1564</span>        <span class="keywordtype">double precision</span>, <span class="keywordtype">intent(in)</span> :: w(ixi^s, nw)</div>
 <div class="line"><a id="l01565" name="l01565"></a><span class="lineno"> 1565</span>        <span class="keywordtype">double precision</span>             :: ei(ixo^s)</div>
 <div class="line"><a id="l01566" name="l01566"></a><span class="lineno"> 1566</span> </div>
-<div class="line"><a id="l01567" name="l01567"></a><span class="lineno"> 1567</span>        <span class="keywordtype">double precision</span> :: vel(ixo^s,1:<a class="code hl_variable" href="namespacemod__global__parameters.html#a6d65136b05163940551f4704a2dc13b8">ndir</a>), emech(ixo^s)</div>
+<div class="line"><a id="l01567" name="l01567"></a><span class="lineno"> 1567</span>        <span class="keywordtype">double precision</span> :: vel(ixi^s,1:<a class="code hl_variable" href="namespacemod__global__parameters.html#a6d65136b05163940551f4704a2dc13b8">ndir</a>), emech(ixi^s)</div>
 <div class="line"><a id="l01568" name="l01568"></a><span class="lineno"> 1568</span> </div>
 <div class="line"><a id="l01569" name="l01569"></a><span class="lineno"> 1569</span>        <span class="keyword">call </span>mhd_semirelati_vel_emech(w,ixi^<a class="code hl_variable" href="namespacemod__global__parameters.html#a8242f42a9b14d7655e6eb74ee23e6195">l</a>,ixo^<a class="code hl_variable" href="namespacemod__global__parameters.html#a8242f42a9b14d7655e6eb74ee23e6195">l</a>,vel,emech)</div>
 <div class="line"><a id="l01570" name="l01570"></a><span class="lineno"> 1570</span>        ei(ixo^s)=w(ixo^s,e_)-emech(ixo^s)</div>
